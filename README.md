@@ -1,7 +1,7 @@
 # 🤖 DS2020 - Introduction to Artificial Intelligence
 ### Indian Institute of Technology, Palakkad
 
-A collection of 5 labs from an Intro to AI course. Covers fundamental concepts like Search Algorithms (BFS, DFS, A*), Adversarial Search (Minimax), Constraint Satisfaction (Sudoku SAT solver), and Machine Learning (Decision Trees). A showcase of practical AI applications.
+This repository contains lab work from the DS2020 Artificial Intelligence course at IIT Palakkad. The labs progressively build up core AI concepts — starting from uninformed and informed search, moving to adversarial game-playing agents, logical reasoning with SAT solvers, and finally supervised machine learning with Decision Trees.
 
 ---
 
@@ -11,11 +11,13 @@ A collection of 5 labs from an Intro to AI course. Covers fundamental concepts l
 |-----|-------|
 | Lab 1 | Search Algorithms — DFS, BFS |
 | Lab 2 | Informed Search — A*, GBFS, UCS |
-| Lab 3 | Adversarial Search — Minimax, Expectiminimax for Stochastic Games |
-| Lab 4 | Logical Reasoning & Constraint Satisfaction — PySAT (Sudoku SAT Solver) |
+| Lab 3 | Adversarial Search — Minimax, Expectiminimax |
+| Lab 4 | Logical Reasoning & CSP — PySAT |
 | Lab 5 | Decision Tree Learning |
 
 ---
+
+## 👨‍💻 Author
 
 **Jatin Vimal**
 B.Tech Data Science & Engineering, IIT Palakkad
